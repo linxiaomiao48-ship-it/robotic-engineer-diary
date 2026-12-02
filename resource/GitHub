@@ -1,0 +1,83 @@
+在 GitHub 上找到适合你的学习资源，其实很简单。 按下面方法操作，就能快速找到适合你当前阶段（0基础 Arduino + 智能育苗/温室控制）的项目和教程。
+
+1. 最基础、最有效的搜索方法
+打开 github.com，在顶部搜索框直接输入关键词，然后用筛选器精炼结果。
+
+推荐搜索词（直接复制用）：
+
+入门基础：
+
+arduino beginner
+arduino blink tutorial
+arduino dht22
+arduino soil moisture
+arduino light sensor
+和你目标最相关（智能温室/育苗）：
+
+arduino greenhouse
+arduino smart greenhouse
+arduino plant monitor
+arduino seedling
+esp32 greenhouse（后期用）
+智能温室 Arduino 或 育苗 Arduino（中文资源）
+高级筛选技巧（搜索后点右边或底部的过滤器）：
+
+Language: C++ 或 Arduino
+语言：C++ 或 Arduino
+Stars: > 10 或 > 50（星星越多通常质量越高）
+排序选 Most stars 或 Recently updated（最近有更新的更好）
+2. 用 Topics（主题标签）找高质量项目
+在搜索框输入：
+
+topic:arduino
+topic:smart-agriculture
+topic:greenhouse
+topic:plant-monitoring
+topic:iot
+topic:dht22
+或者直接访问这些主题页面（复制到浏览器）：
+
+https://github.com/topics/arduino
+https://github.com/topics/smart-agriculture
+https://github.com/topics/greenhouse
+3. 先看这些“精选列表”（Awesome Lists）——效率最高
+这些是别人整理好的优质资源合集，强烈建议先 Star 收藏：
+
+Awesome Agriculture：农业相关开源项目大全
+https://github.com/brycejohnston/awesome-agriculture
+Awesome Arduino：Arduino 工具和项目精选
+https://github.com/m8/awesome-arduino
+Awesome IoT：物联网资源
+https://github.com/HQarroum/awesome-iot
+打开后直接在页面里搜索 “greenhouse”“plant”“sensor”“arduino” 就能找到相关链接。
+
+4. 适合你现在阶段的推荐类型
+优先选这些特征的仓库：
+
+README 写得很清楚（有接线图、材料清单、步骤说明）
+有照片或视频演示
+代码简单，注释多
+最近1-2年内有更新
+Stars 不是特别少（至少有几颗到几十颗）
+现阶段重点找：
+
+点亮 LED、按钮控制（基础）
+DHT11/DHT22 温湿度读取
+光敏电阻 + LED 控制
+简单的植物监测 / 自动浇水 / 小温室控制
+后期再看带 ESP32、网页控制、数据上传的项目。
+
+5. 实用操作建议
+看到喜欢的仓库，先点 Star（收藏），方便以后找。
+点 Fork 到自己账号，可以在上面改代码练习。
+把好的项目链接记到你自己的 robotic-engineer-diary 仓库的学习日志里。
+不要一次看太多，先选 1-2 个简单的跟着做，做完再找下一个。
+快速开始行动
+现在就可以试这三步：
+
+打开 GitHub，搜索 arduino dht22
+再搜索 arduino greenhouse
+打开 Awesome Agriculture 看一眼农业相关项目
+找到几个感兴趣的仓库后，把链接发给我，我可以帮你判断哪个最适合你当前水平，以及怎么开始跟着做。
+
+需要我直接给你几个具体优质仓库的链接和为什么适合你吗？或者你先自己搜一轮，遇到不会判断的再问我。
